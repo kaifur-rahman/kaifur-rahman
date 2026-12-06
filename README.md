@@ -32,6 +32,7 @@ across frontend, APIs, database design and cloud deployment.
 - B.Tech, Computer Science and Engineering, VIT (2021 to 2025)
 
 **Working with:** TypeScript, React, Next.js, Python, FastAPI, MySQL, AWS, Docker
+
 **Exploring:** LLM agents, retrieval (RAG), MCP servers
 
 [kaifur.com](https://kaifur.com) · mail@kaifur.com · [LinkedIn](https://www.linkedin.com/in/kaifur-rahman/)
