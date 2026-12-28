@@ -15,10 +15,10 @@ I'm currently at Resermine, a US-based AI SaaS startup, working in React, TypeSc
 - [Queue-Alert-Backend](https://github.com/kaifur-rahman/Queue-Alert-Backend): a real-time queue with JWT login and WebSockets
 
 ### Tech
-**Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
-**Backend:** Python, Flask, FastAPI, PostgreSQL, MySQL
-**AI:** LLMs, AI agents, LangChain, AWS Bedrock
-**Cloud:** AWS, Docker, CI/CD
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
+- **Backend:** Python, Flask, FastAPI, PostgreSQL, MySQL
+- **AI:** LLMs, AI agents, LangChain, AWS Bedrock
+- **Cloud:** AWS, Docker, CI/CD
 
 **Exploring:** RAG and MCP servers
 
